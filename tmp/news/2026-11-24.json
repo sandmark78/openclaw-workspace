@@ -1,0 +1,183 @@
+[
+  {
+    "title": "OpenAI 发布 preprint：湿实验验证 GPT-6 系列模型具备内在蛋白质设计能力",
+    "url": "https://x.com/OpenAI/status/2125334383490105601",
+    "source": "AIHOT",
+    "summary": "OpenAI 发布新 preprint，报告通过湿实验室验证 GPT-6 系列模型具备内在蛋白质设计能力。模型可依靠推理和代码设计新的蛋白质形状与序列，无需调用专用生物学模型来生成，详情见 openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/。",
+    "leader_tags": [
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
+    "url": "https://claude.com/blog/install-as-app",
+    "source": "AIHOT",
+    "summary": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 股价跌破 83 美元 IPO 发行价，上市不到一周最低跌至 76 美元",
+    "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+    "source": "AIHOT",
+    "summary": "Anthropic 股价跌破 83 美元的 IPO 发行价，周二午盘最低跌至 76 美元，较周一收盘下跌近 12%，距其在 Nasdaq 以 111.33 美元上市不到一周。风投界视其为公开市场对 AI 行业估值的晴雨表，若持续走弱可能压低 AI 初创公司私募估值和其他公司 IPO 前景。同日 Nvidia 也跌超 7%。",
+    "leader_tags": [
+      "jensen huang",
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新",
+    "url": "https://claude.com/blog/skills-over-mcp-tasks-and-more",
+    "source": "AIHOT",
+    "summary": "Anthropic 宣布 Skills over MCP 在 Claude 与 Claude Code 进入公开测试，MCP 服务器可在工具之外发布技能，按需加载以降低上下文占用。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设",
+    "url": "https://www.goodfire.com/research/building-stronger-biological-reasoning-models",
+    "source": "AIHOT",
+    "summary": "Goodfire 与 NVIDIA、Arc Institute 合作开发 BioReason-Pro 2，以 Qwen3.5-9B 为骨干，用可解释性发现原模型过度依赖文本标注、蛋白质与文本嵌入尺度不匹配，据此移除训练输入中的 InterPro 标注、细化推理轨迹并将 ESM3 嵌入重新缩放。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单",
+    "url": "https://www.chinatalk.media/p/jensen-returns",
+    "source": "AIHOT",
+    "summary": "ChinaTalk 主持人 Jordan Schneider 邀请 Chris McGuire 与 Peter Harrell 紧急讨论 Nvidia 董事会在美国政府表态后一致恢复黄仁勋职务，以及美国商务部同日将 Megaspeed 列入实体清单。节目围绕出口管制执法、实体清单是否附加外国直接产品规则（FDPR）、国会相关立法（AI Overwatch、MATCH、RASA）的覆盖范围与局限，以",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让 Agent 无停机防御系统",
+    "url": "https://x.com/thsottiaux/status/2125141302501417232",
+    "source": "AIHOT",
+    "summary": "OpenAI 宣布与 Cisco 合作推出开源 Linux 运行时 Shirudo，让 Agent 编写动态 eBPF 控制来抵御漏洞利用，同时保持服务不中断，为防御方争取测试和部署补丁的时间。作者称这是迈向自适应自防御基础设施的第一步，目标是让防御者与 AI Agent 协作定位受影响系统、测试并共享 shield、在不干扰工作负载的情况下部署。",
+    "leader_tags": [
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Active intrusion campaign against Check Point security management servers",
+    "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+    "score": 220,
+    "comments": 87,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50630594"
+  },
+  {
+    "title": "The Spray Bottle",
+    "url": "https://mechanical-pencil.com/products/spray-bottle",
+    "score": 254,
+    "comments": 73,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50598555"
+  },
+  {
+    "title": "Jetty Pro",
+    "url": "http://hypercritical.co/2026/11/23/jetty-pro",
+    "score": 217,
+    "comments": 86,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50630462"
+  },
+  {
+    "title": "2035 came early",
+    "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+    "score": 894,
+    "comments": 334,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50624497"
+  },
+  {
+    "title": "Cloudflare hides shortcomings of the underlying infrastructure",
+    "url": "https://charlie.fish/posts/2026/11/what-cloudflare-doesnt-tell-you/",
+    "score": 108,
+    "comments": 70,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50632883"
+  },
+  {
+    "title": "A training engine for your local model, using your idle compute",
+    "url": "https://github.com/sous-labs/songe",
+    "score": 119,
+    "comments": 35,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50629231"
+  },
+  {
+    "title": "GTA 6 Running on Windows",
+    "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+    "score": 157,
+    "comments": 196,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50627783"
+  },
+  {
+    "title": "Cognition 发布 SWE-2.1 及高速版 SWE-2.1 Lightning",
+    "url": "https://cognition.com/blog/swe-2-1",
+    "source": "AIHOT",
+    "summary": "Cognition 发布 SWE-2.1，基于 Kimi K3 纯强化学习训练，在 FrontierCode 2.0、Terminal-Bench 4.1 等基准上较 SWE-2 大幅提升，ExploitBench 达 80%、ExploitGym 捕获 27.3% flags，网络安全能力显著增强。"
+  },
+  {
+    "title": "Google Workspace MCP servers 与 gwscli 正式发布，Personal 模式一键开通",
+    "url": "https://x.com/_philschmid/status/2125296446459056156",
+    "source": "AIHOT",
+    "summary": "Philipp Schmid 宣布 Google Workspace MCP servers 与 gwscli 正式 GA，新增 Personal 模式一键开通，无需 Enterprise 计划或绑卡。共 8 个 server 覆盖 Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat、Tasks，免费档为每产品每天 5,000 次请求，发送和分享内置 HITL"
+  },
+  {
+    "title": "GPT-6.2 Astra 用 22 分钟破解 1808 年素描画作者之谜",
+    "url": "https://x.com/gdb/status/2125305172721320165",
+    "source": "AIHOT",
+    "summary": "研究者引述案例称，GPT-6.2 Astra 仅用 22 分钟和公开资料，将耶鲁 Beinecke 图书馆藏的 1808 年蒙特利尔至苏必利尔湖匿名素描画作者鉴定为 vicomte de Chabot，并找到其微缩胶片日记供验证。日记笔迹与素描题注吻合，1808 年 6 月 18 日日记明确写下“我画了一幅素描”；作者认为这标志着模型的研究发现能力正从数学等可验证领域扩展到历史等非确定性领域。"
+  },
+  {
+    "title": "OpenClaw 联合多家机构发布真实任务基准 ShellBench，最强模型完成率约六成",
+    "url": "https://openclaw.ai/blog/shellbench",
+    "source": "AIHOT",
+    "summary": "OpenClaw 与 Hugging Face、Red Hat、UC Berkeley 等机构合作推出 ShellBench，基于超过 1000 万条匿名真实智能体交互构建 100 个日常任务，含 90 个 rubric 评分任务（721 项标准，其中 381 项安全标准）和 10 个代码测试任务，共 53,100 次评分运行。"
+  },
+  {
+    "title": "Amazon 报告黑客用开源框架 Cairn 驱动 AI 智能体在约 11 分钟内自主发现并利用 0-day",
+    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+    "source": "AIHOT",
+    "summary": "Amazon 威胁情报报告称，黑客在开源 AI 渗透测试框架 Cairn 上运行的 AI 智能体，仅凭一句「获取 shell 权限」的指令，就自主发现并利用了一个开源医学影像 AI 应用中未修补的路径遍历 0-day，从映射 API 到任意写文件仅用约 11 分钟，随后写入 Python 反向 shell payload 并以 root 权限获得控制。"
+  },
+  {
+    "title": "ChinaTalk 分析 BIS 租赁算力新规或为美国换取约六个月算力领先",
+    "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow",
+    "source": "AIHOT",
+    "summary": "作者分析美国 BIS 于11月16日发布、11月19日生效的租赁算力临时最终规则，该规则要求向境外数据中心供应芯片需申领许可，门槛约为760块 H100 等效算力，覆盖 Hopper 和 Blackwell 级芯片，并关闭 Foundry Due-Diligence 漏洞。作者基于自建测算模型给出规则执行率与延迟月数的量化区间，并梳理柔佛数据中心和执法风险等关键变量。"
+  },
+  {
+    "title": "卡兹克分享两个优化用户体验和产品动效的 Prompt",
+    "url": "https://x.com/Khazix0918/status/2125110224143171669",
+    "source": "AIHOT",
+    "summary": "数字生命卡兹克分享自己做产品时用的两个 Prompt，一个按用户体验至上的原则审查项目交互并直接修复，一个把项目动效做到细腻丝滑水准。要点包括让 Gemini 当方案顾问、按状态变化逐项审查动效，完成后让 GPT 审查再合并上线。"
+  },
+  {
+    "title": "MiniMax 发布 H3 Family 系列模型，H3 开源百日衍生模型达 1472 个、下载量超 1.48 亿次",
+    "url": "https://mp.weixin.qq.com/s/Maoz76fZdGNaB7tlIVxWWQ",
+    "source": "AIHOT",
+    "summary": "MiniMax 推出 H3 Family，包含 H3、H3-Highspeed、H3-Lite、H3-Image、H3-Image Highspeed 等旗舰模型及 fal、Suno、HeyGen、Pika 等伙伴的多个扩展模型。"
+  },
+  {
+    "title": "2026年11月23日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

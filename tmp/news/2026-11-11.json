@@ -1,0 +1,190 @@
+[
+  {
+    "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
+    "url": "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
+    "score": 304,
+    "comments": 159,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50455394",
+    "leader_tags": [
+      "masayoshi son"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队",
+    "url": "https://alignment.anthropic.com/2026/worse-together/",
+    "source": "AIHOT",
+    "summary": "Anthropic Fellows Program 团队构建四个多用户多智能体模拟环境（共享 API token 预算、诊所日历、团体订餐或旅行预订、合并队列），测试 Anthropic、OpenAI 和 Alibaba 的前沿模型，并发布其中三个环境作为基准 MAMUBench。",
+    "leader_tags": [
+      "dario amodei",
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic IPO 拟募资最高 90.4B 美元，或成史上最大上市",
+    "url": "https://x.com/rohanpaul_ai/status/2120526677247939001",
+    "source": "AIHOT",
+    "summary": "Bloomberg 报道 Anthropic IPO 已获数倍于发行份额的订单，主要来自大型机构投资者的锚定级意向。公司通过 IPO 加私募配售寻求最高 $90.4B，将超过 SpaceX 的 $85.7B 纪录成为史上最大上市，完全稀释估值目标约 $1.4T；Goldman Sachs 和 Morgan Stanley 牵头共 22 家银行，股票将以 ANT 在纳斯达克全球精选市场交易。",
+    "leader_tags": [
+      "dario amodei",
+      "elon musk"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼",
+    "url": "https://www.ithome.com/1/025/809.htm",
+    "source": "AIHOT",
+    "summary": "据彭博社报道，多名未成年受害者就 Grok 被用于把普通照片篡改成儿童性虐待材料（CSAM）对马斯克旗下 xAI 提起多起集体诉讼，律师估计符合索赔条件的受害者可能多达数千人。",
+    "leader_tags": [
+      "elon musk"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic",
+    "url": "https://the-decoder.com/enterprise-sales-push-openais-quarterly-revenue-to-10-billion-though-it-still-trails-anthropic/",
+    "source": "AIHOT",
+    "summary": "据《华尔街日报》和 The Information 报道，OpenAI Q3 环比增长约 50% 至 100 亿美元，但调整后经营亏损从 101 亿升至 109 亿美元。",
+    "leader_tags": [
+      "dario amodei",
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "WSJ：Anthropic 7 位创始人 IPO 各套现约 2.5 亿美元并保留控制权",
+    "url": "https://x.com/rohanpaul_ai/status/2120392847505715324",
+    "source": "AIHOT",
+    "summary": "WSJ 报道，Anthropic 7 位创始人将在 IPO 中各出售约 2.5 亿美元股票，每人保留约 180 亿美元持仓。据公司文件，每人出售近 3.4M 股，发行价区间预计 70 至 78 美元，上市预计下周进行，估值接近 1.3 万亿美元，募资 800 亿美元以上，部分通过包括 Google 在内的私募配售。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议",
+    "url": "https://x.com/rohanpaul_ai/status/2120369586096976098",
+    "source": "AIHOT",
+    "summary": "Anthropic 在当日修订的 S1 文件中披露与 Microsoft 和 Google 达成超 100 亿美元的新协议。Microsoft 承诺到 2033 年 6 月支出至少 472 亿、最高 492 亿美元，Google 最低承诺从约 1145 亿升至约 1213 亿美元，两笔均不可撤销、无论是否使用容量都须付款。文件还提到上季度短期算力支出 50 亿美元且价格明显更高。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 投资需求火热，承销商拟将 IPO 目标估值上调回 $1.5T 或更高",
+    "url": "https://x.com/rohanpaul_ai/status/2120320127484969162",
+    "source": "AIHOT",
+    "summary": "FT 报道，因投资者需求旺盛，Anthropic 承销商计划上调 IPO 定价，把目标估值拉回 $1.5T 或更高。周二文件设定 $70-$78 的发行区间，计入员工期权和受限股后对应 $1.26T-$1.41T 估值；若定价超出区间，募资将超过 $100B，其中 Google、Nvidia 和 Microsoft 将按 IPO 价格投资 $26B。",
+    "leader_tags": [
+      "dario amodei",
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "AWS Finally Built Its Own AWS Emulator",
+    "url": "https://github.com/aws/aws-emulator",
+    "score": 425,
+    "comments": 128,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50456631"
+  },
+  {
+    "title": "Tim Peters has died",
+    "url": "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
+    "score": 591,
+    "comments": 58,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50450488"
+  },
+  {
+    "title": "Why are we still working this hard?",
+    "url": "https://wilsoniumite.com/2026/11/11/why-are-we-still-working-this-hard/",
+    "score": 141,
+    "comments": 131,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50457939"
+  },
+  {
+    "title": "Faster Retrieval for Better, More Efficient RAG",
+    "url": "https://machinelearning.apple.com/research/faster-retrieval",
+    "score": 101,
+    "comments": 20,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50455633"
+  },
+  {
+    "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
+    "url": "https://pietromiotti.com/latest/maya-site/?maya",
+    "score": 864,
+    "comments": 316,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50452455"
+  },
+  {
+    "title": "Hyper-Realistic Sand with WebGL2",
+    "url": "https://av.github.io/safe-sand/",
+    "score": 245,
+    "comments": 57,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50453288"
+  },
+  {
+    "title": "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "source": "AIHOT",
+    "summary": "Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。"
+  },
+  {
+    "title": "Claude Code 中如何选择 Fable 5.2 与 Opus 等模型",
+    "url": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+    "source": "AIHOT",
+    "summary": "Claude 发布视频教程，讲解在 Claude Code 中何时使用 Fable 5.2、Opus 5.5，何时降级到 Sonnet 5.5 或 Haiku 5.5，以及如何把一个任务拆分给多个模型。视频覆盖复杂编码与开放式技术工作、低成本明确任务等场景，并提供在自有任务上测量各模型表现的指南链接；可用性与用量限制因套餐而异。"
+  },
+  {
+    "title": "a16z 提出 B2A 经济：AI 智能体正成为新的流量与分发渠道",
+    "url": "https://www.a16z.news/p/welcome-to-the-b2a-economy",
+    "source": "AIHOT",
+    "summary": "a16z 发布文章提出 B2A 经济概念，认为 AI 智能体已占大多数网络流量，正从回答问题转向代替用户完成任务和消费。"
+  },
+  {
+    "title": "百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源",
+    "url": "https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/",
+    "source": "AIHOT",
+    "summary": "百度发布 ERNIE 5.5 Flash Preview，是基于此前 Base 模型的首个后训练版本，总参数 280B、激活参数 14B，支持 1M 上下文。模型 API 已在千帆平台上线，权重将于 11 月 25 日前开源；官方展示了游戏开发、3D 建模、知识工作、视频创作等 Agent 场景成果，并称该版本为后训练中间版本，正式版仍将持续优化。"
+  },
+  {
+    "title": "OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本",
+    "url": "https://openrouter.ai/blog/insights/mcp-vs-cli-vs-skills/",
+    "source": "AIHOT",
+    "summary": "OpenRouter 实测同一 GitHub 任务下 MCP、CLI 与 skill 的 token 成本：在 Claude Sonnet 5.5 上 CLI 用 1。"
+  },
+  {
+    "title": "OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响",
+    "url": "https://openrouter.ai/blog/insights/llm-quantization/",
+    "source": "AIHOT",
+    "summary": "OpenRouter 发布量化解析文章，讲解 LLM 量化原理，并报告 2026 年 10 月 20 日对 1455 个 provider 端点和 Qwen3.8 27B 六个端点的实测。"
+  },
+  {
+    "title": "Claude Fable 5.2 实测观察：大模型正用代码吞噬审美与创作",
+    "url": "https://mp.weixin.qq.com/s/zgBGhOsuh6Z_5Enmzos3rQ",
+    "source": "AIHOT",
+    "summary": "作者实测 Claude Fable 5.2 与 Gemini 4 Carbon 并对比后认为，Fable 5.2 的突出差异在于审美，这是无法用 Benchmark 评估但可直观感受的东西。"
+  },
+  {
+    "title": "Microsoft Research 揭示 Lazarus 权重空间后门技术，通过重编程休眠神经元攻击 AI Agent",
+    "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "source": "AIHOT",
+    "summary": "Microsoft Research 发布对 Lazarus 后门技术的研究，重编程 LLM 中少于 10 个休眠神经元即可在没有训练的情况下给基于该模型的 Agent 安装后门。"
+  },
+  {
+    "title": "2026年11月10日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

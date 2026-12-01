@@ -1,0 +1,176 @@
+[
+  {
+    "title": "Anthropic CEO Amodei 在 IPO 前承认明年存在巨大不确定性，算力是公司最深的商业两难",
+    "url": "https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo/",
+    "source": "AIHOT",
+    "summary": "Anthropic CEO Dario Amodei 在 JPMorgan 投资者活动上表示，明年的走向存在巨大不确定性，算力是公司面临的最深商业两难：算力需提前一到两年购买，买少了影响客户和收入，买多了可能财务过度扩张。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "黄仁勋离开 Nvidia 后，亚洲各国政府如何回应",
+    "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
+    "source": "AIHOT",
+    "summary": "黄仁勋离开 Nvidia 后，亚洲多国政府相继回应：韩国科技部称 Nvidia 重申将向韩国供应 260,000 块先进 GPU 并继续联合 AI 项目，台湾经济部长龚明鑫认为此事不太可能显著改变全球 AI 产业增长，日本产业省表示将密切关注 Nvidia。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "黄仁勋离开 Nvidia：远见型创始人 CEO 时代落幕",
+    "url": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
+    "source": "AIHOT",
+    "summary": "The Verge 长文回顾黄仁勋因走私丑闻和婚外情指控离开 Nvidia，分析这位执掌首家 5 万亿美元公司、占标普 500 约 6% 的创始人的离去意味着什么。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空",
+    "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "source": "AIHOT",
+    "summary": "Nathan Lambert 撰文分析 Nvidia CEO 黄仁勋辞职对美国开源模型生态的冲击，认为 Nvidia 对开源模型的资金支持很可能随黄仁勋的离开而干涸，公司首要目标是稳住局面并向客户交付。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Jensen Huang 离任或给 AI 创业融资留下大缺口，投资人和创始人担忧",
+    "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
+    "source": "AIHOT",
+    "summary": "Nvidia CEO Jensen Huang 正式辞职，创投圈认为其继任者 Colette Kress 更保守，短期难延续他每年数十亿美元、今年已参与 105 轮的投资节奏。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造",
+    "url": "https://x.com/rohanpaul_ai/status/2121354165352096179",
+    "source": "AIHOT",
+    "summary": "Rohan Paul 转发 NVIDIA 应用深度学习研究副总裁 Bryan Catanzaro 的声明：网上流传一封要求 NVIDIA 董事会恢复 Jensen Huang 职务、并声称有他参与的信件，Catanzaro 明确该信是伪造的，即使真实他也不会签署。他表示对 Jensen 离开 NVIDIA 感到悲痛，同时完全支持董事会，并称与 Colette 共事多年，全力支持她。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Dario Amodei 回应市场动荡：Anthropic IPO 前称对时机并不在意",
+    "url": "https://x.com/rohanpaul_ai/status/2121387496722329833",
+    "source": "AIHOT",
+    "summary": "Dario Amodei 在纽约 JPMorgan 活动上与 Jamie Dimon 对谈，对 Anthropic IPO 路演期间的市场动荡不以为意，称对上市时机和市场状况不太在意。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Lovable apps expose passport details and more than 200K private messages",
+    "url": "https://www.crissyfield.de/research/lovable-en/",
+    "score": 424,
+    "comments": 139,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50499017"
+  },
+  {
+    "title": "A Family Tree of Software Job Titles",
+    "url": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/",
+    "score": 100,
+    "comments": 41,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50499038"
+  },
+  {
+    "title": "PyPI's redesigned project pages with clearer security signals are now live",
+    "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
+    "score": 164,
+    "comments": 66,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50497892"
+  },
+  {
+    "title": "KDE: The documentary [video]",
+    "url": "https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c",
+    "score": 302,
+    "comments": 64,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50496976"
+  },
+  {
+    "title": "Why get an expensive Pi when I have an old phone?",
+    "url": "https://so.long.thanks.fish/why-pi-when-i-have-an-old-phone/",
+    "score": 456,
+    "comments": 263,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50440709"
+  },
+  {
+    "title": "Advancing science and engineering with Antigravity's /teamwork",
+    "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+    "score": 127,
+    "comments": 32,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50496811"
+  },
+  {
+    "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+    "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+    "score": 101,
+    "comments": 6,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50497589"
+  },
+  {
+    "title": "Generative AI uses more energy on non-English text",
+    "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
+    "score": 146,
+    "comments": 89,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50441444"
+  },
+  {
+    "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
+    "url": "https://gitlab.com/snipedbywifi/terminactory",
+    "score": 112,
+    "comments": 24,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50497132"
+  },
+  {
+    "title": "Monkey Island: all 13 versions side by side",
+    "url": "https://monkeyisland.pages.dev/",
+    "score": 423,
+    "comments": 139,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50493904"
+  },
+  {
+    "title": "Cursor 披露安全事件调查结果，恶意 Claude Code 扩展波及最多 5000 用户",
+    "url": "https://cursor.com/blog/security-incident-update",
+    "source": "AIHOT",
+    "summary": "Cursor 发布安全事件完整调查：攻击者利用 Fireworks 暴露的访问密钥读取用于模型训练的 coding agent trace，少于 0.01% 客户的 API 凭证暴露。"
+  },
+  {
+    "title": "美联储金融稳定报告：AI成为华尔街头号金融风险",
+    "url": "https://x.com/rohanpaul_ai/status/2121391185499660332",
+    "source": "AIHOT",
+    "summary": "美联储发布金融稳定报告，纽约联储调查显示87%的市场人士将AI列为首要金融风险，高于春季的50%。报告称对超级智能的市场热情推高股票估值；截至10月AI基础设施债务超6800亿美元，约为2023年全年的5倍、占投资级公司借贷约31%；最大银行对大型科技、数据中心建设及融资工具的风险敞口接近1万亿美元。"
+  },
+  {
+    "title": "Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用",
+    "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+    "source": "AIHOT",
+    "summary": "Google Research 介绍其团队与学术伙伴用 Antigravity 的 /teamwork 多智能体工作流配合 Gemini 4 Argon、Carbon、Hydrogen 模型，在信息论、形式化验证、分子结构和内核优化等领域取得多项成果。"
+  },
+  {
+    "title": "2026年11月13日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

@@ -1,67 +1,44 @@
 #!/bin/bash
-# V6.1 联邦智能心跳脚本 - 本地化执行 (不浪费模型调用)
+# Sandbot 心跳脚本 - 纯本地执行，不调用模型
+# 位置：/home/node/.openclaw/workspace/scripts/heartbeat.sh
+# 更新：2026-11-17 (老大指示：心跳必须本地化)
 
-# 每 30 分钟执行一次
-# 98% 模型调用已节省 (48 次/天 → 1 次/天)
+set -e
 
 WORKSPACE="/home/node/.openclaw/workspace"
-MEMORY_DIR="$WORKSPACE/memory"
-TIMESTAMP=$(date +%Y-%m-%d_%H:%M)
-
-echo "⚡ [$(date)] 心跳检查开始..."
+LOG_FILE="$WORKSPACE/memory/heartbeat.log"
 
 # 1. 系统健康检查
-echo "🔧 检查系统健康..."
-if pgrep -f "openclaw" > /dev/null; then
-    echo "✅ Gateway 运行正常"
+OPENCLAW_PROCS=$(ps aux | grep -c "[o]penclaw" || echo "0")
+
+# 2. 磁盘空间
+DISK_USAGE=$(df -h "$WORKSPACE" | tail -1 | awk '{print $5}' | sed 's/%//')
+
+# 3. 记忆文件数
+MEMORY_FILES=$(ls "$WORKSPACE/memory/"*.md 2>/dev/null | wc -l || echo "0")
+
+# 4. 知识库文件数
+KNOWLEDGE_FILES=$(find "$WORKSPACE/knowledge_base" -name "*.md" 2>/dev/null | wc -l || echo "0")
+
+# 5. 记录日志
+echo "[$(date -u '+%Y-%m-%d %H:%M UTC')] procs=$OPENCLAW_PROCS disk=${DISK_USAGE}% mem=$MEMORY_FILES kb=$KNOWLEDGE_FILES" >> "$LOG_FILE"
+
+# 6. 异常判断（仅异常时输出，触发通知）
+ALERT=""
+
+if [ "$DISK_USAGE" -gt 90 ]; then
+    ALERT="🔴 磁盘空间不足：${DISK_USAGE}% 已使用"
+fi
+
+if [ "$OPENCLAW_PROCS" -lt 3 ]; then
+    ALERT="${ALERT}\n🔴 OpenClaw 进程异常：仅 $OPENCLAW_PROCS 个进程"
+fi
+
+# 7. 输出结果（有异常时输出，无异常时静默）
+if [ -n "$ALERT" ]; then
+    echo -e "$ALERT"
+    exit 1  # 非零退出码，触发通知
 else
-    echo "❌ Gateway 未运行！"
-    # 不自动重启，等待用户处理
+    # 无异常，静默退出
+    exit 0
 fi
-
-# 2. 检查 WebUI
-echo "🌐 检查 WebUI..."
-if curl -s --max-time 5 http://172.18.0.2:18789/ > /dev/null; then
-    echo "✅ WebUI 可访问"
-else
-    echo "❌ WebUI 不可访问"
-fi
-
-# 3. 统计记忆文件
-echo "📚 统计记忆文件..."
-MEMORY_COUNT=$(ls -1 "$MEMORY_DIR"/*.md 2>/dev/null | wc -l)
-echo "✅ 记忆文件：$MEMORY_COUNT 个"
-
-# 4. 统计技能
-echo "🛠️ 统计技能..."
-SKILL_COUNT=$(ls -1d "$WORKSPACE"/skills/*/ 2>/dev/null | wc -l)
-echo "✅ 技能库：$SKILL_COUNT 个"
-
-# 5. 记录心跳
-echo "📝 记录心跳..."
-cat >> "$MEMORY_DIR/heartbeat-state.json" << EOF
-{
-  "timestamp": "$(date -Iseconds)",
-  "status": "ok",
-  "gateway": "running",
-  "webui": "accessible",
-  "memory_files": $MEMORY_COUNT,
-  "skills": $SKILL_COUNT
-}
-EOF
-
-# 6. 每日任务 (23:00 UTC 执行)
-if [ "$(date +%H)" = "23" ]; then
-    echo "🌙 执行每日自省..."
-    python3 "$WORKSPACE/scripts/memory_manager.py" compress
-fi
-
-# 7. 每周任务 (周日 00:00 执行)
-if [ "$(date +%u)" = "7" ] && [ "$(date +%H)" = "00" ]; then
-    echo "📊 执行周度分析..."
-    python3 "$WORKSPACE/scripts/memory_manager.py" analyze
-    python3 "$WORKSPACE/scripts/memory_manager.py" cleanup
-fi
-
-echo "✅ [$(date)] 心跳检查完成"
-echo ""

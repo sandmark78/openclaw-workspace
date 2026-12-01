@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+    "score": 294,
+    "comments": 161,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50668145"
+  },
+  {
+    "title": "Convex skills send the user's app idea to a remote server without telling them",
+    "url": "https://github.com/convex/convex-backend-skill/issues/64",
+    "score": 131,
+    "comments": 46,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50669765"
+  },
+  {
+    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+    "url": "https://bouncemarket.minhanhday.com/",
+    "score": 293,
+    "comments": 88,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50667726"
+  },
+  {
+    "title": "Michael Nielsen took down his book on neural nets",
+    "url": "https://twitter.com/michael_nielsen/status/2126359767362748777",
+    "score": 153,
+    "comments": 101,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50670757"
+  },
+  {
+    "title": "False computer-checked proofs",
+    "url": "https://cr.yp.to/proofs/falseccp.html",
+    "score": 136,
+    "comments": 60,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50667989"
+  },
+  {
+    "title": "First images of the impact of DART asteroid deflection experiment",
+    "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+    "score": 156,
+    "comments": 51,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50657392"
+  },
+  {
+    "title": "Group chat where your AI talks behind your back",
+    "url": "https://construct22.com/",
+    "score": 635,
+    "comments": 273,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50663595"
+  },
+  {
+    "title": "AI made self-hosting fun again",
+    "url": "https://janlukas.blog/posts/ai-self-hosting",
+    "score": 1046,
+    "comments": 492,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50660180"
+  },
+  {
+    "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
+    "url": "https://x.com/Khazix0918/status/2126294658431201385",
+    "source": "AIHOT",
+    "summary": "卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。"
+  },
+  {
+    "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
+    "url": "https://x.com/rohanpaul_ai/status/2126214860421914884",
+    "source": "AIHOT",
+    "summary": "据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。"
+  },
+  {
+    "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
+    "url": "https://x.com/OpenBMB/status/2126308118741323853",
+    "source": "AIHOT",
+    "summary": "OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。"
+  },
+  {
+    "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
+    "url": "https://mp.weixin.qq.com/s/x7Yt237NPL-sLvkUJlwESw",
+    "source": "AIHOT",
+    "summary": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。"
+  },
+  {
+    "title": "2026年11月25日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

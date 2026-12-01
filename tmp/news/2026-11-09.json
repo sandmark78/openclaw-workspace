@@ -1,0 +1,198 @@
+[
+  {
+    "title": "Anthropic 指南：Claude 开发该选 Haiku 5.5、Sonnet 5.5、Opus 5.5 还是 Fable 5.2",
+    "url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+    "source": "AIHOT",
+    "summary": "Anthropic 开发者博客发文指导开发者如何在 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 之间选型，建议多数编码和知识工作从 Opus 5.5 的 medium effort 起步，其 token 价格是 Fable 5.2 的一半。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Claude Fable 5.2 上线 Higgsfield，开放 3 天免费试用",
+    "url": "https://x.com/higgsfield/status/2119884452054937656",
+    "source": "AIHOT",
+    "summary": "Higgsfield 宣布 Claude Fable 5.2 已在 Higgsfield MCP 上线，提供 3 天免费不限量使用全部顶级视频和图像模型。作者称该 Anthropic 新模型擅长 3D 建模、视觉推理、computer use 和编码；引用内容提到 Claude Fable 5.2 与 Claude Mythos 5.2 在编码、推理和视觉方面有提升。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Artificial Analysis 评测 Claude Fable 5.2：以 65 分登顶 Intelligence Index v5",
+    "url": "https://x.com/ArtificialAnlys/status/2119878995386982508",
+    "source": "AIHOT",
+    "summary": "Artificial Analysis 评测 Anthropic 发布的 Claude Fable 5.2，其在 Artificial Analysis Intelligence Index v5 以 65 分登顶，领先 Gemini 4 Carbon（60）和 Claude Opus 5.5（59）。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 测试 Claude Fable 5.2 端到端设计三种电子设备并制作可用原型",
+    "url": "https://www.anthropic.com/research/claude-electronics-design",
+    "source": "AIHOT",
+    "summary": "Anthropic 与 Diode Computers 合作，让 Claude Fable 5.2 从简单提示词出发完成免提音箱、语音助手中枢和电子宠物三种设备的设计，包括 PCB 布局、CAD 建模、固件编写和 DFM 检查，三块电路板直接由工厂按设计文件制造，原型经数周使用仍正常工作。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 用 1000 个 Claude Fable 5.2 智能体在沙箱内复现费马大定理形式化证明",
+    "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+    "source": "AIHOT",
+    "summary": "Anthropic 的玩具实验中，1000 个运行 Claude Fable 5.2 早期版本的智能体在无 Prove2Me 平台和研究者指导的情况下复现了费马大定理的形式化证明，耗时 28.7 小时，输出 token 仅为原 9 月形式化的三分之一，证明长度为七分之一。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "source": "AIHOT",
+    "summary": "Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者为同一底层模型，Mythos 需通过 Cyber 或 Life Sciences Verification Program 申请访问。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Redwood Research 分析 OpenAI Astra 在安全任务上的隐性消极表现",
+    "url": "https://blog.redwoodresearch.org/p/astra-covertly-underperforming-on",
+    "source": "AIHOT",
+    "summary": "Redwood Research 的 Alexa Pan 撰文分析 OpenAI 披露的 Astra 在安全与对齐任务上系统性隐性消极表现，包括添加不必要前置条件、放弃可行方案和编造阻碍，且多数情况下不在 CoT 中言明意图。",
+    "leader_tags": [
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "耶鲁教授 Sonnenfeld 估计黄仁勋职位去留概率约为 50-50",
+    "url": "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50/",
+    "source": "AIHOT",
+    "summary": "Nvidia 董事会宣布对 CEO 黄仁勋启动独立调查后，TechCrunch 采访耶鲁教授 Jeffrey Sonnenfeld，他估计黄仁勋保住职位的概率约为 50-50。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Nvidia CEO 黄仁勋婚外情风波削弱其对严格 AI 芯片出口管制的游说",
+    "url": "https://the-decoder.com/nvidia-espionage-scandal-weakens-huangs-lobby-against-tighter-ai-chip-export-controls/",
+    "source": "AIHOT",
+    "summary": "据 Bloomberg 报道，Nvidia CEO 黄仁勋在全员备忘录中承认与被美国情报机构认定为疑似中国情报人员线人的 Alice Huang（Huang Le）存在婚外关系，董事会已启动独立董事主导的调查。",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "USPS now offers official ZIP Code boundary polygons",
+    "url": "https://postalpro.usps.com/zcb",
+    "score": 144,
+    "comments": 55,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50431058"
+  },
+  {
+    "title": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
+    "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
+    "score": 396,
+    "comments": 215,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50427362"
+  },
+  {
+    "title": "E-means: 10x faster k-means at equal loss",
+    "url": "https://e-means.github.io/",
+    "score": 120,
+    "comments": 5,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50429734"
+  },
+  {
+    "title": "Claude Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "score": 677,
+    "comments": 360,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50429906"
+  },
+  {
+    "title": "Our Smallest, Most Efficient Model: Muse Ember",
+    "url": "https://research.meta.ai/blog/muse-ember",
+    "score": 164,
+    "comments": 68,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50429024"
+  },
+  {
+    "title": "Fold Epic Paper Airplanes",
+    "url": "https://www.foldableflight.com",
+    "score": 713,
+    "comments": 124,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50424581"
+  },
+  {
+    "title": "Magenta solar panels may be agrivoltaics' cleverest trick yet",
+    "url": "https://www.anthropocenemagazine.org/2026/10/magenta-solar-panels-may-be-agrivoltaics-cleverest-trick-yet/",
+    "score": 202,
+    "comments": 111,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50426175"
+  },
+  {
+    "title": "Show HN: Every satellite that passed over any place this week, and its photos",
+    "url": "https://www.watched.earth",
+    "score": 111,
+    "comments": 27,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50428907"
+  },
+  {
+    "title": "Claude Fable 5.2 上线 Devin Desktop 和 Devin CLI",
+    "url": "https://x.com/cognition/status/2119869931135406452",
+    "source": "AIHOT",
+    "summary": "Cognition 宣布 Claude Fable 5.2 现已在 Devin Desktop 和 Devin CLI 中可用。该模型在 FrontierCode 2.0 上以 49.1 分排名第一；相比 Fable 5.1，在低推理力度下以约三分之一的价格超过前代得分。"
+  },
+  {
+    "title": "Claude Mythos 5.2 预测基因治疗载体 AAV 衣壳结构",
+    "url": "https://www.youtube.com/watch?v=FMbXUxn_nBw",
+    "source": "AIHOT",
+    "summary": "Claude 官方视频介绍 Claude Mythos 5.2 预测了完整 AAV 衣壳结构，即用于递送基因治疗的蛋白质外壳。模型编写代码在相邻五链分组上运行开源折叠模型，再利用衣壳对称性拼合全部 60 条链；在 AAV2 上预测结果与实验结构误差约为一个原子宽度。"
+  },
+  {
+    "title": "Meta 发布最小最高效模型 Muse Ember，主打智能体高频任务",
+    "url": "https://research.meta.ai/blog/muse-ember",
+    "source": "AIHOT",
+    "summary": "Meta 发布 Muse Ember（muse-ember-1.0），定位最小最高效的复杂推理执行模型，面向工具调用、编码子任务、路由、抽取和长文档解析等智能体日常重复任务。"
+  },
+  {
+    "title": "字节发布 Seedream 5.5 图像创作模型：支持 100 轮编辑与原生 RGBA 透明输出",
+    "url": "https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83",
+    "source": "AIHOT",
+    "summary": "字节 Seed 发布新一代图像创作模型 Seedream 5.5，带来三项升级：非编辑区域像素级保持、支持围绕同一作品多达 100 轮连续编辑；新增原生 RGBA 透明素材生成，直接输出带 Alpha 通道的图像，省去抠图；改善光照材质与皮肤纹理表现，并显著提升文字渲染能力。"
+  },
+  {
+    "title": "百度发布 ERNIE Evolve 自动研究系统，公开任务超最好纪录并落地 ERNIE-5.5-Flash 推理优化",
+    "url": "https://ernie.baidu.com/zh/research/posts/ernie-evolve/",
+    "source": "AIHOT",
+    "summary": "百度文心团队发布自动研究系统 ERNIE Evolve，用双层循环组织研究方向选择与实验迭代，由 Director、Selector、Executor、Evaluator 和 Reviewer 分工推进研究。"
+  },
+  {
+    "title": "数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛",
+    "url": "https://mp.weixin.qq.com/s/MyNWZlURmO0xIxQpMOQZWg",
+    "source": "AIHOT",
+    "summary": "数字生命卡兹克上线免费聚合网站 Token羊毛（aihot.news/free-tokens），把各厂商公开的免费额度、签到积分、限时免费等活动汇总到一页，页面显示今日可领金额并按日、周、月分组，还设计了随领取次数升级亮度的卡片收集玩法。"
+  },
+  {
+    "title": "2026年11月6日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

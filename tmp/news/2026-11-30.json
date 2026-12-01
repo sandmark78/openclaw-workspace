@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "score": 344,
+    "comments": 467,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50701252",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "score": 691,
+    "comments": 367,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50698903",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "url": "https://weights-as-code.pages.dev/",
+    "score": 431,
+    "comments": 143,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50699217"
+  },
+  {
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "score": 127,
+    "comments": 101,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50703563"
+  },
+  {
+    "title": "A 5090 has more transistors than existed on the planet in 1972",
+    "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+    "score": 218,
+    "comments": 88,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50703799"
+  },
+  {
+    "title": "We Must Pace the Frontier, Part 2",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "score": 225,
+    "comments": 392,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50699609"
+  },
+  {
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "score": 112,
+    "comments": 47,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50701430"
+  },
+  {
+    "title": "iOS on iPod Nano",
+    "url": "https://github.com/nfzerox/iOSOniPodNano",
+    "score": 100,
+    "comments": 30,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50678290"
+  },
+  {
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal [nsfw]",
+    "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+    "score": 140,
+    "comments": 34,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50704996"
+  },
+  {
+    "title": "Roc version 0.1.0, eight years in the making",
+    "url": "https://rtfeldman.com/roc-0.1.0",
+    "score": 392,
+    "comments": 93,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50698834"
+  },
+  {
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+    "score": 184,
+    "comments": 58,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50704546"
+  },
+  {
+    "title": "2026年11月27日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

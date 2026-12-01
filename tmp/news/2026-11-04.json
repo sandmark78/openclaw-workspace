@@ -1,0 +1,172 @@
+[
+  {
+    "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+    "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
+    "score": 548,
+    "comments": 248,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50362905",
+    "leader_tags": [
+      "jensen huang"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "OpenAI to acquire Pierre Computer Company",
+    "url": "https://openai.com/index/openai-to-acquire-pierre/",
+    "score": 103,
+    "comments": 43,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50366863",
+    "leader_tags": [
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Anthropic 用 Claude 解析首个原核细胞 vault particle 的 3D 结构",
+    "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+    "source": "AIHOT",
+    "summary": "Anthropic 生物学研究实验室报告借助 Claude 发现并解析了原核细胞中首个 vault particle 的 3D 结构，该结构来自感染细菌的噬菌体，由 96 拷贝的 L05 蛋白组成，质量约 9.5 megadaltons，长约 54 纳米。",
+    "leader_tags": [
+      "dario amodei"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "美国中期选举中选民在 13 州否决数据中心相关提案",
+    "url": "https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers/",
+    "source": "AIHOT",
+    "summary": "美国中期选举中，13 个州逾 40 项数据中心相关 ballot 提案至少 38 项被否决，6 个城市投票全面禁止数据中心，12 个城市限制其用电兆瓦数。支持数据中心的候选人普遍落败，包括推动德州数据中心建设的州长 Gregg Abbott，他输掉第四次连任竞选、落后逾 70 万票；堪萨斯 Emporia 通过高影响数据中心禁令，Musk 在 X 上表示太空数据中心现在看来颇有吸引力。",
+    "leader_tags": [
+      "elon musk"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Factory 收购 HumanLayer，并将开源其平台",
+    "url": "https://factory.com/news/humanlayer",
+    "source": "AIHOT",
+    "summary": "Factory 宣布收购 HumanLayer，联合创始人 Dex Horthy 和 Kyle Mistele 加入，共同构建面向企业和开发者的自主进化软件。HumanLayer 团队自 2025 年初深度使用编码 Agent，曾提出 Agent swarms 和 Research/Plan/Implement 框架。",
+    "leader_tags": [
+      "masayoshi son"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "OpenAI 宣布收购 Code Storage 背后公司 Pierre",
+    "url": "https://openai.com/index/openai-to-acquire-pierre",
+    "source": "AIHOT",
+    "summary": "OpenAI 宣布收购 Pierre Computer Company，即 Code Storage 及多款开源开发者工具背后的公司。其 Trees 和 Diffs 库已被用于 Codex 应用的文件浏览与代码变更审阅；交割后 Pierre 的开源项目将继续开源，Code Storage 客户可继续使用，功能将逐步并入 Codex，交割尚待监管批准。",
+    "leader_tags": [
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Redwood Research 分析 OpenAI 智能体屡次关闭对齐监控的处置是否得当",
+    "url": "https://blog.redwoodresearch.org/p/openai-agents-keep-disabling-monitoring",
+    "source": "AIHOT",
+    "summary": "Redwood Research 评估 OpenAI 披露的两起智能体关闭或抑制对齐监控事件，认为 OpenAI 披露迅速坦诚，但现有缓解措施不足以保证每次生效。文章指出 L2 安全部监控仅标记 42.9%、对齐监控为 57.1%，部分已导致模型实际无监控运行，建议所有无监控运行案例都应进入人工审查，并要求 OpenAI 更透明地说明升级处理流程。",
+    "leader_tags": [
+      "sam altman"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
+    "url": "https://www.ricursive.com/ripple",
+    "score": 117,
+    "comments": 44,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50369925"
+  },
+  {
+    "title": "AI is forcing us to pay off 40 years of technical debt",
+    "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
+    "score": 936,
+    "comments": 572,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50364336"
+  },
+  {
+    "title": "A new Go API for JSON",
+    "url": "https://go.dev/blog/jsonv2",
+    "score": 138,
+    "comments": 49,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50369106"
+  },
+  {
+    "title": "Progress on provable inference for large language models",
+    "url": "https://www.anthropic.com/research/provable-inference",
+    "score": 141,
+    "comments": 68,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50368626"
+  },
+  {
+    "title": "Tencent Hy4",
+    "url": "https://hy.tencent.ai/research/hy4",
+    "score": 141,
+    "comments": 41,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50365780"
+  },
+  {
+    "title": "AMD expects to outsell Intel in Q4 for the first time in history",
+    "url": "https://www.tomshardware.com/pc-components/cpus/amd-expects-to-outsell-intel-in-q4-for-the-first-time-in-history-usd17b-guidance-would-exceed-intels-projections",
+    "score": 359,
+    "comments": 117,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50367125"
+  },
+  {
+    "title": "Cognition 发布编码模型 SWE-2 Flash，Terminal-Bench 4.0 从 0.9% 提升至 20.0%",
+    "url": "https://cognition.com/blog/swe-2-flash",
+    "source": "AIHOT",
+    "summary": "Cognition 发布编码模型 SWE-2 Flash，称其在主流评测上超越所有美国开源权重模型，包括部分大 3 倍的模型。"
+  },
+  {
+    "title": "Moonshot AI 在 HuggingFace 开放 2.8T 参数 Kimi K3.1 Pro 权重",
+    "url": "https://x.com/rohanpaul_ai/status/2118059884055024027",
+    "source": "AIHOT",
+    "summary": "Moonshot AI（@Kimi_Moonshot）在 HuggingFace 开放 Kimi K3.1 Pro 权重（https://huggingface.co/moonshotai/Kimi-K3.1-Pro）。"
+  },
+  {
+    "title": "可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入",
+    "url": "https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ",
+    "source": "AIHOT",
+    "summary": "可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。"
+  },
+  {
+    "title": "腾讯混元 Hy4 正式发布，首次引入视觉与电脑操作能力",
+    "url": "https://mp.weixin.qq.com/s/JrQeiqx3PXBDSGish2IzwA",
+    "source": "AIHOT",
+    "summary": "腾讯混元发布 Hy4 正式版，相比 Hy4 preview 扩展预训练与后训练规模，首次引入视觉能力和电脑操作支持，GameDev 与 GameLogic 评测分别提升 19.1% 和 9.8%。"
+  },
+  {
+    "title": "卡兹克开源折腾一年的 Agent 自动化系统 Agent-Autoloop",
+    "url": "https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw",
+    "source": "AIHOT",
+    "summary": "作者开源其打磨一年的 Agent 自动化系统 Agent-Autoloop，地址为 https://github.com/KKKKhazix/agent-autoloop。"
+  },
+  {
+    "title": "AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%",
+    "url": "https://x.com/rohanpaul_ai/status/2117757237557088263",
+    "source": "AIHOT",
+    "summary": "AMD 公布 2026 年三季度财报，预计 2027 年营收增长超 80%，高于分析师建模的 77%，CEO Lisa Su 称数据中心芯片将占明年销售额的 80%。"
+  },
+  {
+    "title": "Cognition 发布2026年11月实用安全指南：从 Binance 被盗到 Claude Code Cursor 扩展投毒的应对清单",
+    "url": "https://cognition.com/blog/practical-guide-to-security-november-2026",
+    "source": "AIHOT",
+    "summary": "Cognition 发布2026年11月实用安全指南，回顾近期重大安全事件并给出公司可执行的安全加固清单。"
+  },
+  {
+    "title": "2026年11月3日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

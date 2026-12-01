@@ -351,44 +351,60 @@ cat memory/2026-02-*.md
 
 ---
 
-## 💓 心跳机制
+## 💓 心跳机制 (2026-11-17 更新)
+
+### ⚠️ 铁律：心跳必须本地化，禁止调用模型
+```
+❌ 禁止：心跳时调用模型（浪费 API）
+✅ 必须：心跳纯本地执行（shell 脚本）
+✅ 必须：无异常时静默（不发消息）
+✅ 必须：有异常时才通知（带解决方案）
+```
 
 ### 心跳触发
 ```
 频率：每 30 分钟
-触发：用户发送心跳提示词
-提示词："Read HEARTBEAT.md if exists..."
+触发：Cron 自动触发
+执行方式：本地 shell 脚本，不调用模型
 ```
 
-### 心跳检查清单
+### 心跳检查清单（本地执行）
 ```bash
+#!/bin/bash
+# 心跳脚本：/home/node/.openclaw/workspace/scripts/heartbeat.sh
+
 # 1. 系统健康
-ps aux | grep openclaw
-curl http://172.18.0.2:18789/
+ps aux | grep -c "[o]penclaw"
 
-# 2. 子 Agent 状态
-ls subagents/*/SOUL.md
+# 2. 磁盘空间
+df -h /home/node/.openclaw/workspace | tail -1 | awk '{print $5}'
 
-# 3. 记忆系统
-ls memory/*.md | wc -l
-ls knowledge_base/*.md | wc -l
+# 3. 记忆文件数
+ls /home/node/.openclaw/workspace/memory/*.md 2>/dev/null | wc -l
 
-# 4. 技能系统
-ls skills/
+# 4. 知识库文件数
+find /home/node/.openclaw/workspace/knowledge_base -name "*.md" 2>/dev/null | wc -l
 
-# 5. ROI 验证
-# (每任务检查，非心跳时)
+# 5. 异常判断（仅异常时通知）
+# - 磁盘 >90% → 通知
+# - OpenClaw 进程数 <3 → 通知
+# - 其他 → 静默
 ```
 
-### 心跳回复
+### 心跳回复规则
 ```
-无异常 → HEARTBEAT_OK
-有异常 → 立即汇报 (带解决方案)
+无异常 → 静默（不发任何消息）
+有异常 → 立即通知（带解决方案）
+
+异常条件：
+  - 磁盘使用 >90%
+  - OpenClaw 进程数 <3
+  - Gateway 不可访问
 
 不要:
-  - 每次心跳都汇报琐事
-  - 重复之前的任务
-  - 编造检查结果
+  - ❌ 调用模型做心跳
+  - ❌ 每次心跳都汇报
+  - ❌ 无异常时发消息
 ```
 
 ---

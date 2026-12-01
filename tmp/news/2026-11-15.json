@@ -1,0 +1,75 @@
+[
+  {
+    "title": "马斯克等高管联署请愿，要求 Nvidia 恢复黄仁勋 CEO 职务",
+    "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
+    "source": "AIHOT",
+    "summary": "要求 Nvidia 恢复被罢免 CEO 黄仁勋职务的请愿书，截至周六下午已获得超过 11.5 万个签名，包括 5,965 名在职员工、1,108 名前员工和 63,063 名股东，马斯克、Replit CEO Amjad Masad 和 Epic Games CEO Tim Sweeney 均已联署。",
+    "leader_tags": [
+      "jensen huang",
+      "elon musk"
+    ],
+    "priority": "leader"
+  },
+  {
+    "title": "The MacBook Pro's OLED PWM problem",
+    "url": "https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/",
+    "score": 348,
+    "comments": 177,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50506719"
+  },
+  {
+    "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
+    "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
+    "score": 237,
+    "comments": 107,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50463399"
+  },
+  {
+    "title": "Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests",
+    "url": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
+    "score": 179,
+    "comments": 82,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50509411"
+  },
+  {
+    "title": "Things That Turbo Pascal Is Smaller Than (2011)",
+    "url": "https://prog21.dadgum.com/116.html",
+    "score": 160,
+    "comments": 78,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50506894"
+  },
+  {
+    "title": "Emacs Is My Browser",
+    "url": "https://joshblais.com/blog/emacs-as-my-browser/",
+    "score": 140,
+    "comments": 73,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50507553"
+  },
+  {
+    "title": "Understanding Positional Embeddings in Modern LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "score": 173,
+    "comments": 14,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50506376"
+  },
+  {
+    "title": "All AI-generated code should be Open Source",
+    "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+    "score": 937,
+    "comments": 514,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50507303"
+  },
+  {
+    "title": "2026年11月13日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]
