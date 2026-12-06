@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "score": 504,
+    "comments": 118,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50749376"
+  },
+  {
+    "title": "NixOS 26.11",
+    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+    "score": 155,
+    "comments": 59,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50751083"
+  },
+  {
+    "title": "How Far Behind Are Open-Weight Models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "score": 360,
+    "comments": 296,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50748168"
+  },
+  {
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "score": 405,
+    "comments": 166,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50749139"
+  },
+  {
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "score": 156,
+    "comments": 27,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50750276"
+  },
+  {
+    "title": "Laravel for COBOL",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "score": 306,
+    "comments": 104,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50748433"
+  },
+  {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "score": 330,
+    "comments": 109,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50747624"
+  },
+  {
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "score": 664,
+    "comments": 371,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50744609"
+  },
+  {
+    "title": "Launching S3 Wormhole",
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+    "score": 122,
+    "comments": 33,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50736311"
+  },
+  {
+    "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+    "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+    "score": 117,
+    "comments": 35,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50713045"
+  },
+  {
+    "title": "2026年12月2日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]
