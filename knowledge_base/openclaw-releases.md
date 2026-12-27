@@ -1,100 +1,109 @@
 # OpenClaw 发布记录追踪
 
 **创建时间**: 2026-11-08  
-**最后更新**: 2026-11-08 20:00 UTC
+**最后更新**: 2026-12-26 20:00 UTC
 
 ---
 
-## 最新版本: v2026.11.2
+## 最新版本: 2026.12.24-beta.1 (预发布) 🆕
 
-**发布日期**: 2026-11-02 (约一周前)  
-**PR 数量**: 115 个  
-**主要贡献者**: @steipete, @RomneyDa, @obviyus, @vincentkoc 等
+**发布日期**: 2026-12-24  
+**类型**: Beta 预发布  
+**来源**: https://github.com/openclaw/openclaw/releases
 
 ### 核心亮点
 
-#### 1. 隐私与信任边界强化
-- 配置密钥、对话内容、工具错误、通道载荷不再泄露到诊断日志
-- 强制 provider 和导航信任边界
-- MCP grants 在 warm CLI turns 后释放
+#### 1. 升级失败回滚保护 (重大改进)
+- 升级失败时，回滚操作保留聊天记录并恢复 HEARTBEAT.md
+- PR: #230670, #214099
+- 贡献者: @RomneyDa, @daniel-lxs, @BObereder, @obviyus
 
-#### 2. 账户安全投递
-- 持久重试和计划投递中保留发送者和账户身份
-- WhatsApp 身份查找恢复
-- Teams 路由和允许列表设置在重载时保留
+#### 2. 聊天消息完整性改进
+- 部分发送后补全完整答案
+- 包含 agent 发送后修订的文件
+- 工具已交付消息时不再报告缺失回复
+- PR: #231811, #231728, #195909
 
-#### 3. Gateway 可用性提升
-- 减少诊断捕获工作量
-- 避免 Gateway 在插件清理或病态 Telegram 表时阻塞
-- 取消通道启动期间的关闭
-- 恢复临时 schema-lease 冲突
+#### 3. 闲置工作区自动恢复
+- 发送消息或运行自动化可恢复已移除的闲置工作区对话
+- 无需手动恢复
+- PR: #230664, #202800
 
-#### 4. 更安全的恢复和更新
-- 更新过程中保留配置的插件可执行文件和环境引用
-- macOS 服务恢复在 Trash 访问被拒绝时修复
-- 避免更新自封锁和中断更新挂起
+#### 4. 知识页面版本对比与恢复
+- 知识页面 owner 可对比保存版本
+- 可恢复早期标题和文本，不丢失替换版本
+- PR: #231471
 
-#### 5. 原生客户端恢复
-- iOS 重连导航保持响应
-- Android 聊天启动状态保留
-- Apple model 和 computer-use 资源在临时初始化失败后恢复
+#### 5. Telegram 个人账户一键连接
+- 个人账户可通过一次性链接连接到新 bot
+- 设置时可选择是否查看普通群消息
+- PR: #231839, #231247, #231321, #231409
 
-#### 6. 安装和状态正确性
-- 恢复 Ubuntu 默认权限下的浏览器扩展安装
-- 处理 Windows 状态目录大小写
-- 保留数据库所有权
+#### 6. 插件/技能安装卡片化
+- 请求插件或技能时，agent 显示安装卡片供审查
+- 不再自动安装
+- PR: #231503
 
-### 其他修复
-- 模型路由和 providers: 修复禁用推理、tier-suffixed 设置、别名等
-- Codex 和 Claude 集成: 保留导入登录、刷新继承工作区编辑
-- 内存和嵌入: 限制组装召回上下文
-- Worker 和数据库生命周期: 保持不可用环境不出现在准入预算中
-- Agent 执行: 正确重试依赖工具、停止退化流参数
-- 更新诊断: 避免 FIFO 挂起
-- 设置和兼容性: 保持技能启用、恢复 Bun-only 安装兼容性
-- 配置编辑: 显示不可访问的配置根
-- 聊天界面: 支持键盘提交选定答案
-- 通道和通知: 退役过期 Discord 组件
-- 调度: 保留提及心跳轮询的提醒
-- 移动、浏览器和语音: 显示来自其他客户端的消息进度
-- 媒体和资源恢复: 保留超大生成媒体
-- 执行和认证: 交付结果优先执行通知
+#### 7. iOS 改进
+- 切换模型/effort/speed 不丢失草稿
+- 录音器直接发送语音消息
+- PR: #209149, #219909
 
----
+#### 8. 长对话性能优化
+- 长聊天和 fork 在压缩后不再重载整个对话
+- Agent 可分页浏览历史，不跳过中间消息
+- PR: #231814, #231751, #231911
 
-## ClawHub 状态 (2026-11-08)
+### 其他改进
 
-**网站**: clawhub.ai (从 clawhub.com 重定向)  
-**状态**: 正常运行
-
-### 官方技能分类
-- GitHub, VS Code, Notion, Slack, Gmail
-- Google Drive, Google Sheets, Google Calendar
-- Linear, Figma, Trello
-- WhatsApp 通道插件
-
-### CLI 发布工具
-```bash
-npm i -g clawhub
-clawhub login
-clawhub skill publish ./my-skill --slug my-skill --version 1.0.0
-clawhub package publish your-org/your-plugin
-```
+- **远程访问**: 新设置使用 OpenClaw ID v2，Tailscale/Cloudflare Access 管理员可配置
+- **共享聊天**: 每个参与者可独立存储/加载 Code Mode 值
+- **Side chat**: 立即打开草稿，仅在发送第一条消息时复制父对话
+- **会话搜索**: 支持部分匹配/错别字，全角文本不区分大小写，可按设备筛选
+- **会话列表**: 链接或语音消息启动的聊天在首次回复后自动命名
+- **Control UI**: GitHub 链接打开位置可选，附件上下文标题可见，插件文件浏览保持位置
+- **终端**: 运行中可插入消息/命令/shell 行，长草稿保持响应
+- **Agent sessions**: 协调器可在项目中启动 worker，sessions_create 使用 projectId 替代 cwd
+- **工具搜索**: 可按 agent 开关，支持中文词组匹配和复数形式
+- **Web search**: Anthropic Messages 路由可使用托管搜索
 
 ---
 
-## 文档站状态 (2026-11-08)
+## 上一版本: 2026.12.18-beta.3 (预发布)
 
-**网站**: docs.openclaw.ai  
-**状态**: 正常运行
+**发布日期**: 2026-12-18  
+**类型**: Beta 预发布  
 
-### 主要文档区域
-- Get started, Install, Channels, Agents
-- Capabilities, ClawHub, Models, Platforms
-- Gateway & Ops, Reference, Releases, Help
+### 核心亮点
 
-### 关键信息
-- Node 26 推荐，或 Node 24.22.1+ / Node 26.12.1+
-- MIT 许可，社区驱动
-- 由 OpenClaw Foundation (501(c)(3)) 开发
-- 支持通道: Discord, Google Chat, iMessage, Matrix, Microsoft Teams, Signal, Slack, Telegram, WhatsApp, Zalo 等
+#### 1. 模型配额耗尽自动续接 (重大功能)
+- 模型用完配额后，兼容的 fallback 模型可以从已记录的工具结果继续工作
+- 不重复已完成的工作，不丢失已委派的任务
+- PR: #227712, #227348
+
+---
+
+## 当前运行版本
+
+**版本**: OpenClaw 2026.7.1  
+**状态**: ⚠️ 落后最新版本约 5 个月
+
+---
+
+## 升级建议
+
+| 项目 | 说明 |
+|------|------|
+| 当前版本 | 2026.7.1 |
+| 最新版本 | 2026.12.24-beta.1 |
+| 差距 | ~5 个月 |
+| 风险 | 中 (beta 版本可能有未知问题) |
+| 建议 | 等 2026.12.24 正式版发布后升级 |
+
+---
+
+## 历史版本归档
+
+- 2026.12.18-beta.3 - 模型配额续接
+- 2026.7.1 - 当前运行版本
+- ... (更早版本略)
