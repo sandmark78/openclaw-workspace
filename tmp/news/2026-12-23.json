@@ -1,0 +1,64 @@
+[
+  {
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "score": 642,
+    "comments": 104,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51025885"
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "score": 215,
+    "comments": 100,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51026332"
+  },
+  {
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "score": 226,
+    "comments": 92,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51025260"
+  },
+  {
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "score": 278,
+    "comments": 79,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51022963"
+  },
+  {
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "score": 438,
+    "comments": 141,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51019176"
+  },
+  {
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "score": 482,
+    "comments": 148,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51022690"
+  },
+  {
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "score": 107,
+    "comments": 14,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51022194"
+  },
+  {
+    "title": "2026年12月22日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "score": 332,
+    "comments": 105,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51052051"
+  },
+  {
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "score": 207,
+    "comments": 83,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51050669"
+  },
+  {
+    "title": "Found a backdoor on my NixOS laptop",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "score": 439,
+    "comments": 338,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51050196"
+  },
+  {
+    "title": "The Grug Brained Developer (2022)",
+    "url": "https://grugbrain.dev/",
+    "score": 512,
+    "comments": 175,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51049398"
+  },
+  {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "score": 206,
+    "comments": 140,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=51050528"
+  },
+  {
+    "title": "2026年12月24日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

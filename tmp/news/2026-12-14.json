@@ -1,0 +1,80 @@
+[
+  {
+    "title": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "score": 569,
+    "comments": 527,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50895017"
+  },
+  {
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "score": 1619,
+    "comments": 707,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50889013"
+  },
+  {
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "score": 255,
+    "comments": 133,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50893169"
+  },
+  {
+    "title": "No home",
+    "url": "https://ethanmarcotte.com/wrote/no-home/",
+    "score": 161,
+    "comments": 56,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50894248"
+  },
+  {
+    "title": "Permission received from Arm to keep running this site",
+    "url": "https://arm.jonpalmisc.com/?date=20261214",
+    "score": 476,
+    "comments": 65,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50894458"
+  },
+  {
+    "title": "I cut GTA Online loading times by 70% (2021)",
+    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+    "score": 149,
+    "comments": 53,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50893962"
+  },
+  {
+    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+    "score": 151,
+    "comments": 17,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50893491"
+  },
+  {
+    "title": "Service Degradation on Microsoft 365",
+    "url": "https://status.cloud.microsoft/#2026-12-14",
+    "score": 218,
+    "comments": 94,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50891222"
+  },
+  {
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "url": "https://status.hashicorp.com",
+    "score": 454,
+    "comments": 291,
+    "source": "Hacker News",
+    "hn_url": "https://news.ycombinator.com/item?id=50889233"
+  },
+  {
+    "title": "2026年12月11日 美股盘后日报",
+    "url": "https://finews.elsetech.app/",
+    "source": "FiNews",
+    "summary": "美股日报"
+  }
+]

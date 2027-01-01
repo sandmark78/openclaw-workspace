@@ -1,0 +1,14 @@
+{
+  "task_id": "AZ-M-016",
+  "batch": 2,
+  "range": "5001..20000",
+  "total_numbers": 15000,
+  "max_steps": 278,
+  "leaders": [
+    17647,
+    17673
+  ],
+  "cross_validation": "pass",
+  "mismatches": 0,
+  "elapsed_seconds": 0.28
+}

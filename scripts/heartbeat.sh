@@ -1,44 +1,43 @@
 #!/bin/bash
-# Sandbot 心跳脚本 - 纯本地执行，不调用模型
-# 位置：/home/node/.openclaw/workspace/scripts/heartbeat.sh
-# 更新：2026-11-17 (老大指示：心跳必须本地化)
-
-set -e
-
-WORKSPACE="/home/node/.openclaw/workspace"
-LOG_FILE="$WORKSPACE/memory/heartbeat.log"
+# 心跳检查脚本 - 纯本地执行
 
 # 1. 系统健康检查
-OPENCLAW_PROCS=$(ps aux | grep -c "[o]penclaw" || echo "0")
+OPENCLAW_PROCS=$(ps aux | grep -c "[o]penclaw")
 
 # 2. 磁盘空间
-DISK_USAGE=$(df -h "$WORKSPACE" | tail -1 | awk '{print $5}' | sed 's/%//')
+DISK_USAGE=$(df -h /home/node/.openclaw/workspace 2>/dev/null | tail -1 | awk '{print $5}' | sed 's/%//')
 
-# 3. 记忆文件数
-MEMORY_FILES=$(ls "$WORKSPACE/memory/"*.md 2>/dev/null | wc -l || echo "0")
+# 3. Gateway 可访问性
+GATEWAY_STATUS=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:18789/ 2>/dev/null || echo "000")
 
-# 4. 知识库文件数
-KNOWLEDGE_FILES=$(find "$WORKSPACE/knowledge_base" -name "*.md" 2>/dev/null | wc -l || echo "0")
+# 4. 记忆文件数
+MEMORY_FILES=$(ls /home/node/.openclaw/workspace/memory/*.md 2>/dev/null | wc -l)
 
-# 5. 记录日志
-echo "[$(date -u '+%Y-%m-%d %H:%M UTC')] procs=$OPENCLAW_PROCS disk=${DISK_USAGE}% mem=$MEMORY_FILES kb=$KNOWLEDGE_FILES" >> "$LOG_FILE"
+# 5. 异常判断
+ABNORMAL=false
+REASONS=""
 
-# 6. 异常判断（仅异常时输出，触发通知）
-ALERT=""
-
-if [ "$DISK_USAGE" -gt 90 ]; then
-    ALERT="🔴 磁盘空间不足：${DISK_USAGE}% 已使用"
+if [ "$DISK_USAGE" -gt 90 ] 2>/dev/null; then
+    ABNORMAL=true
+    REASONS="${REASONS}磁盘使用 ${DISK_USAGE}% (>90%)\n"
 fi
 
-if [ "$OPENCLAW_PROCS" -lt 3 ]; then
-    ALERT="${ALERT}\n🔴 OpenClaw 进程异常：仅 $OPENCLAW_PROCS 个进程"
+if [ "$OPENCLAW_PROCS" -lt 3 ] 2>/dev/null; then
+    ABNORMAL=true
+    REASONS="${REASONS}OpenClaw 进程数 ${OPENCLAW_PROCS} (<3)\n"
 fi
 
-# 7. 输出结果（有异常时输出，无异常时静默）
-if [ -n "$ALERT" ]; then
-    echo -e "$ALERT"
-    exit 1  # 非零退出码，触发通知
+if [ "$GATEWAY_STATUS" != "200" ]; then
+    ABNORMAL=true
+    REASONS="${REASONS}Gateway 不可访问 (HTTP ${GATEWAY_STATUS})\n"
+fi
+
+# 6. 输出结果
+if [ "$ABNORMAL" = true ]; then
+    echo "ABNORMAL"
+    echo -e "$REASONS"
+    exit 1
 else
-    # 无异常，静默退出
+    echo "OK"
     exit 0
 fi
